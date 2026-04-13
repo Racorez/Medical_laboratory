@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link rel="stylesheet" href="main.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body dir="rtl">
+
+  <!-- Start Navbar -->
+  <nav class="w-full sm:px-16 px-4 py-4 font-poppins relative flex justify-between items-center bg-white shadow-sm"
+    dir="ltr">
+    <!-- Logo Section - Centered on large screens -->
+    <a href="#" class="order-0 lg:order-2 lg:mx-auto">
+      <img class="w-[100px] h-[49px] lg:w-[117px]" src="/img/logo.png" alt="Company Logo">
+    </a>
+
+    <!-- Desktop Navigation Menu -->
+    <div class="hidden lg:flex order-2 lg:order-1 flex-1">
+      <ul class="flex items-center space-x-2 lg:space-x-5">
+        <!-- Call to Action Button -->
+        <li>
+          <button
+            class="text-[#ff5d24] border border-[#ff5d24] py-2 px-4 lg:py-3 lg:px-6 hover:bg-[#ff5d24] hover:text-white transition-all duration-300">
+            دعنا نتحدث
+          </button>
+        </li>
+
+        <!-- Shopping Cart Icon -->
+        <li>
+          <a class="ml-4"><i class="fa-solid fa-bag-shopping cursor-pointer hover:text-[#ff5d24]"></i></a>
+        </li>
+
+        <!-- Navigation Links -->
+        <li
+          class="cursor-pointer transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#home">اتصل</a>
+        </li>
+        <li
+          class="cursor-pointer transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#">مدونة</a>
+        </li>
+        <li
+          class="cursor-pointer transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#">تجول في السوق</a>
+        </li>
+        <li
+          class="cursor-pointer transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#">خدمات</a>
+        </li>
+        <li
+          class="cursor-pointer transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#">ابحاث</a>
+        </li>
+        <li
+          class="cursor-pointer active transition-all duration-200 font-semibold hover:text-[#ff5d24] text-[16px] lg:text-[18px]">
+          <a href="#">الصفحة الرئيسية</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Mobile Menu Toggle Button -->
+    <div class="flex lg:hidden order-3 ml-auto transition-all duration-700">
+      <i id="mobile-menu-button" class="fa-solid fa-bars cursor-pointer text-2xl"></i>
+    </div>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu"
+      class="hidden lg:hidden  bg-[#fff] text-white w-full p-6 z-40 absolute top-20 left-0 right-0 rounded-xl transition-all duration-700">
+      <ul class="flex flex-col items-center space-y-4">
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 active hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">الصفحة الرئيسية</a>
+        </li>
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 text-black hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">ابحاث</a>
+        </li>
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 text-black hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">خدمات</a>
+        </li>
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 text-black hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">مدونة</a>
+        </li>
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 text-black hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">تجول في السوق</a>
+        </li>
+        <li
+          class="w-full text-center py-2 cursor-pointer transition-all duration-500 text-black hover:text-[#ff5d24] text-[18px]">
+          <a href="#" class="block w-full">اتصل</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- End Navbar -->
+
+
+  <!-- Start Main Baanner Area -->
+  <section id="Home" class="py-10 flex items-end justify-between flex-col lg:flex-row w-full">
+
+    <!-- Text Content (Left Side) -->
+    <div class="sm:px-16 sm:py-16 px-6 flex self-center flex-col text-right">
+      <!-- Promo Badge -->
+      <div class="uppercase mb-2 flex items-end rounded-[10px] justify-center lg:justify-start">
+        <div>
+          <p class="text-primary w-fit py-3 px-3 rounded-full font-bold box md:text-[15px]">
+            المختبر والعلوم في
+          </p>
+        </div>
+      </div>
+      <!-- End Promo Badge -->
+
+      <!-- Main Heading -->
+      <h1 class="text-[50px] max-sm:text-[37px] leading-[80px] font-semibold">
+        العلم ليس سوى التصور في
+      </h1>
+
+      <!-- Description Text -->
+      <p class="mt-6 md:text-[18px] max-w-[500px] text-right">
+        أبجد هوز الجزر، وتعزيز التطوير الجامعي، لكنها السود بعض الوقت. حياة قبيحة.
+        أبجد هوز الجزر، وتعزيز التطوير الجامعي، لكنها السود بعض الوقت. حياة قبيحة.
+      </p>
+
+      <!-- Call-to-Action Button -->
+      <div class="w-full flex justify-center lg:justify-start">
+        <a href="#"
+          class="w-fit mt-5 primary px-6 py-5 text-white hover:bg-transparent border border-[#ff5d24] hover:text-[#ff5d24] transition">
+          جعل التعيين
+        </a>
+      </div>
+    </div>
+
+    <!-- Image Content (Right Side) -->
+    <div class="w-[360px] sm:w-[550px] h-[550px] mt-10 m-auto">
+      <img src="/img/banner-img1.png" alt="Laboratory banner image">
+    </div>
+
+    <!-- Decorative Background Elements -->
+    <div>
+      <!-- Rotating decorative element 1 -->
+      <div class="absolute left-[5%] top-[16%] z-[-1] animate-[rotateme_20s_linear_infinite] max-[1024px]:hidden">
+        <img src="/img/1.png" alt="Decorative element" class="w-full h-full">
+      </div>
+
+      <!-- Rotating decorative element 2 -->
+      <div class="absolute right-[50%] top-[69%] z-[-1] animate-[rotateme_20s_linear_infinite] max-[1024px]:hidden">
+        <img src="/img/3.png" alt="Decorative element" class="w-full h-full">
+      </div>
+
+      <!-- Rotating decorative element 3 -->
+      <div class="absolute left-[25%] top-[55%] z-[-1] animate-[rotateme_20s_linear_infinite] max-[1024px]:hidden">
+        <img src="/img/5.png" alt="Decorative element" class="w-full h-full">
+      </div>
+
+      <!-- Rotating decorative element 4 -->
+      <div class="absolute left-[5%] top-[69%] z-[-1] animate-[rotateme_20s_linear_infinite] max-[1024px]:hidden">
+        <img src="/img/2.png" alt="Decorative element" class="w-full h-full">
+      </div>
+    </div>
+
+  </section>
+  <!-- End  Main Baanner Area -->
+
+
+
+  <!-- Start  Boxis Area -->
+  <section class="py-16 flex items-center justify-center px-4 lg:px-16 w-full">
+    <div class="flex flex-wrap lg:flex-nowrap items-center justify-center gap-4 w-full">
+
+      <!-- Card 1: Laboratory Accreditation -->
+      <div class="p-4 w-full sm:max-w-md relative overflow-hidden">
+        <div class="flex h-full yellow py-8 px-5 flex-col items-center text-center shadow-lg">
+          <!-- Icon and Title Section -->
+          <div class="flex flex-col items-center justify-center text-white mb-4">
+            <div class="w-10 h-10 flex items-center justify-center mb-2">
+              <!-- Laboratory Icon -->
+              <img src="/img/laboratory (1).png" alt="Laboratory accreditation icon" class="filter brightness-0 invert">
+            </div>
+            <h2 class="text-xl font-medium">الاعتماد المختبري</h2>
+          </div>
+
+          <!-- Description and Link Section -->
+          <div class="flex flex-col justify-center flex-grow">
+            <p class="leading-relaxed text-base text-white">
+              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو
+              شكل توضع الفقرات في الصفحة التي يقرأها. ولذلك
+            </p>
+            <!-- Read More Link with hover effect -->
+            <a href="#"
+              class="mt-3 text-white inline-flex items-center justify-center hover:text-orange-100 hover:underline">
+              معرفة المزيد
+              <i class="fa-solid fa-arrow-right mr-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Decorative Elements (absolute positioned) -->
+        <div>
+          <img src="/img/9.png" alt="Decorative shape" class="absolute bottom-[-60px] right-0">
+          <img src="/img/10.png" alt="Decorative shape" class="absolute top-0 right-[50px]">
+        </div>
+      </div>
+
+      <!-- Card 2: Analytical Techniques -->
+      <div class="p-4 w-full sm:max-w-md relative overflow-hidden">
+        <!-- Card Content Container with green background -->
+        <div class="flex h-full green py-8 px-5 flex-col items-center text-center shadow-lg">
+          <!-- Icon and Title Section -->
+          <div class="flex flex-col items-center justify-center text-white mb-4">
+            <div class="w-10 h-10 flex items-center justify-center mb-2">
+              <!-- Microscope Icon -->
+              <img src="/img/microscope.png" alt="Microscope icon for analytical techniques"
+                class="filter brightness-0 invert">
+            </div>
+            <h2 class="text-xl font-medium">التقنيات التحليلية</h2>
+          </div>
+
+          <!-- Description and Link Section -->
+          <div class="flex flex-col justify-center flex-grow">
+            <p class="leading-relaxed text-base text-white">
+              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو
+              شكل توضع الفقرات في الصفحة التي يقرأها. ولذلك
+            </p>
+            <!-- Read More Link with hover effect -->
+            <a href="#"
+              class="mt-3 text-white inline-flex items-center justify-center hover:text-orange-100 hover:underline">
+              معرفة المزيد
+              <i class="fa-solid fa-arrow-right mr-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Decorative Elements (absolute positioned) -->
+        <div>
+          <img src="/img/9.png" alt="Decorative shape" class="absolute top-0 right-[-60px]">
+          <img src="/img/10.png" alt="Decorative shape" class="absolute bottom-0 left-0">
+        </div>
+      </div>
+
+      <!-- Card 3: Laboratory Services -->
+      <div class="p-4 w-full sm:max-w-md relative overflow-hidden">
+        <!-- Card Content Container with primary color background -->
+        <div class="flex h-full primary py-8 px-5 flex-col items-center text-center shadow-lg">
+          <!-- Icon and Title Section -->
+          <div class="flex flex-col items-center justify-center text-white mb-4">
+            <div class="w-10 h-10 flex items-center justify-center mb-2">
+              <!-- Laboratory Services Icon -->
+              <img src="/img/laboratory.png" alt="Laboratory services icon" class="filter brightness-0 invert">
+            </div>
+            <h2 class="text-xl font-medium">خدمات المختبر</h2>
+          </div>
+
+          <!-- Description and Link Section -->
+          <div class="flex flex-col justify-center flex-grow">
+            <p class="leading-relaxed text-base text-white">
+              هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو
+              شكل توضع الفقرات في الصفحة التي يقرأها. ولذلك
+            </p>
+            <!-- Read More Link with hover effect -->
+            <a href="#"
+              class="mt-3 text-white inline-flex items-center justify-center hover:text-orange-100 hover:underline">
+              معرفة المزيد
+              <i class="fa-solid fa-arrow-right mr-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Decorative Elements (absolute positioned) -->
+        <div>
+          <img src="/img/9.png" alt="Decorative shape" class="absolute bottom-[-60px] left-0">
+          <img src="/img/10.png" alt="Decorative shape" class="absolute top-0 right-[50px]">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End  Boxis Area -->
+
+
+
+
+  <!-- Start About Area -->
+  <section class="py-28 relative" dir="ltr">
+    <div class="container mx-auto px-8 lg:px-16">
+      <div class="flex flex-col lg:flex-row items-center gap-5">
+        <!-- Content Section (left side on desktop) -->
+        <div class="w-full lg:w-1/2 space-y-6 order-2 lg:order-1">
+          <!-- Section badge with orange background -->
+          <p class="text-primary text-sm font-semibold"><span class="bg-orange-100">معلومات</span> عنا</p>
+
+          <!-- Main heading -->
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">نحن اكتشافات نعطي الحل الخاص بك</h2>
+
+          <!-- Description paragraph -->
+          <p class="text-gray-600 leading-relaxed">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية، بحيث
+            تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل. أوصت منظمة الصحة العالمية أن كرة السلة
+            الحوامل. ابتسم من فضلك سحب الدبابات طبقة العشاء ماك أو المواد المضادة للاكسدة.
+          </p>
+
+          <!-- Features list in two columns -->
+          <div class="flex flex-col md:flex-row gap-6">
+            <!-- First column of features -->
+            <ul class="space-y-2 text-gray-700">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> الفحص
+                المجهري المتقدم في</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i>
+                الروبوتات المتقدمة</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> اختبار
+                البيئة</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> علم
+                الأمراض التشريحي</li>
+            </ul>
+
+            <!-- Second column of features -->
+            <ul class="space-y-2 text-gray-700">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> البحوث
+                الكيميائية</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> اختبار
+                علم الأمراض</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i> تحضير
+                عينة</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-yellow-400"></i>
+                مختبرات الصحة</li>
+            </ul>
+          </div>
+
+          <!-- Action buttons section -->
+          <div class="flex items-center gap-4 pt-4">
+            <!-- Learn More button -->
+            <a href="#"
+              class="primary px-6 py-3 text-white hover:bg-transparent border border-[#ff5d24] hover:text-[#ff5d24] transition">معرفة
+              المزيد في</a>
+
+            <!-- YouTube Play Button with Animation -->
+            <div class="relative ml-8 cursor-pointer">
+              <!-- Static Circle -->
+              <div
+                class="w-14 h-14 border border-[#ff5d24] rounded-full flex items-center justify-center z-10 relative">
+                <a href="https://www.youtube.com/watch?v=bk7McNUjWgw"
+                  class="video-btn youtube-popup text-xl w-full h-full flex items-center justify-center">
+                  <i class="fa-solid fa-play text-black text-[11px]"></i>
+                </a>
+              </div>
+
+              <!-- Ping Animation Circle -->
+              <div class="w-14 h-14 bg-[#ff5d24] rounded-full absolute top-0 left-0 animate-ping opacity-75 z-0">
+              </div>
+
+              <!-- Pulse Animation Circle -->
+              <div
+                class="w-14 h-14 border-2 border-[#ff5d24] rounded-full absolute top-0 left-0 animate-pulse opacity-50 z-0">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image Section (right side on desktop) -->
+        <div class="w-full lg:w-1/2 order-1 lg:order-2">
+          <div class="about-image">
+            <img src="/img/about-img1.png" alt="Laboratory image"
+              class="w-full max-w-[600px] h-auto object-cover rounded-xl">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative background elements -->
+    <!-- Bottom right decorative shape -->
+    <div class="absolute bottom-0 right-0 -z-10 max-lg:hidden">
+      <img src="/img/bg-shape1.png" alt="Decorative background shape" class="w-[800px]">
+    </div>
+
+    <!-- Top left rotating decorative element -->
+    <div class="absolute left-[3%] top-[-5%] z-[-1] animate-[rotateme_20s_linear_infinite] max-[1024px]:hidden">
+      <img src="/img/3.png" alt="Rotating decorative element" class="w-full h-full">
+    </div>
+  </section>
+  <!-- End  About Area -->
+
+
+
+  <!-- Start Service Area -->
+  <section class="flex items-center justify-center px-8 w-full py-16">
+    <div class="container mx-auto px-4 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row justify-between items-center gap-8 mb-12">
+        <div class="max-w-3xl text-center lg:text-right">
+          <!-- Services Badge -->
+          <span class="inline-block px-3 py-1 text-md font-semibold text-green-600 bg-green-100 mb-3">
+            خدمات
+          </span>
+          <!-- Main Heading -->
+          <h1 class="text-2xl sm:text-4xl font-bold leading-relaxed text-gray-900">
+            ليس هناك شك في الحصول على الخدمة الخاصة بك على مدى سنة من الخبرة
+          </h1>
+        </div>
+
+        <!-- CTA Button (Desktop only) -->
+        <div class="hidden lg:block">
+          <a href="#"
+            class="px-8 py-3 text-white primary hover:bg-transparent border border-orange-500 hover:text-[#ff5d24] transition-colors duration-300 font-medium max-[1280px]:hidden">
+            أخبرنا المزيد في
+          </a>
+        </div>
+      </div>
+
+      <!-- Services Grid Layout -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 cursor-pointer">
+
+        <!-- Service Card 1: Advanced Robotics -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-orange-100 to-orange-50 rounded-full mb-5">
+            <img src="/img/coding.png" alt="Advanced Robotics" class="w-10 h-10 filter-orange">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">الروبوتات المتقدمة</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 2: Diabetes Test -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-green-100 to-green-50 rounded-full mb-5">
+            <img src="/img/glucose-meter.png" alt="Diabetes Test" class="w-10 h-10 filter-green">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">اختبار مرض السكري</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 3: Pathology Test -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-yellow-100 to-yellow-50 rounded-full mb-5 group">
+            <img src="/img/computer.png" alt="Pathology Test" class="w-10 h-10 filter-yellow">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">اختبار علم الأمراض</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 4: Health Lab -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-yellow-100 to-yellow-50 rounded-full mb-5 group">
+            <img src="/img/microscope.png" alt="Health Lab" class="w-10 h-10 filter-yellow">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">مختبر الرعاية الصحية</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 5: Alternative Energy -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-green-100 to-green-50 rounded-full mb-5">
+            <img src="/img/ecology.png" alt="Alternative Energy" class="w-10 h-10 filter-green">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">طاقة بديلة</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 6: Artificial Intelligence -->
+        <div
+          class="bg-white p-8 shadow-md hover:shadow-lg transition duration-300 h-full flex flex-col hover:-translate-y-2">
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-b from-orange-100 to-orange-50 rounded-full mb-5">
+            <img src="/img/ai.png" alt="Artificial Intelligence" class="w-10 h-10 filter-orange">
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">الذكاء الاصطناعي</h3>
+          <p class="text-gray-600 mb-6 flex-grow">
+            أبجد هوز دولور الجلوس امات، إيليت تعزيز الرصد وطال الحوار الاقتصادي الاستراتيجي والحيوية،
+            بحيث تعبا وحزنا، وبعض الأشياء الهامة التي يجب القيام القبيل.
+          </p>
+          <a href="#"
+            class="text-orange-500 font-medium inline-flex items-center hover:text-orange-700 hover:underline mt-auto">
+            معرفة المزيد في
+            <i class="fa-solid fa-arrow-right mr-3"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End  Services Area -->
+
+
+
+  <!-- Start  Appointment Area -->
+  <section class="relative py-16 bg-gray-50 overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8 max-w-7xl relative z-10">
+
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <span class="inline-block px-3 py-2 text-sm font-semibold text-[#ff5d24] bg-orange-100 mb-4">
+          جدولة المواعيد
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          نحن هنا لخدمتك في الوقت المناسب
+        </h2>
+        <p class="text-gray-600 text-lg leading-relaxed">
+          فريقنا من الخبراء جاهز لمساعدتك في تلبية احتياجات عملك. حدد موعدًا اليوم لمناقشة متطلباتك والحصول على حلول
+          مخصصة.
+        </p>
+      </div>
+
+
+      <div class="relative rounded-xl overflow-hidden bg-gray-900">
+
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-gray-900 opacity-95"></div>
+
+
+        <div class="relative z-10 flex flex-col lg:flex-row items-center">
+
+          <div class="w-full lg:w-1/2 p-12 text-white">
+            <h3 class="text-2xl font-bold mb-6">تواصل مع مستشارينا</h3>
+            <p class="text-gray-300 mb-8 leading-relaxed">
+              نقدم استشارات مجانية لتقييم احتياجات عملك وتقديم الحلول المناسبة. فريقنا من الخبراء متاح على مدار الساعة
+              لمساعدتك.
+            </p>
+
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-blue-600 py-3 px-3 cursor-pointer rounded-lg">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="mr-4">
+                  <h4 class="text-lg font-semibold">الاتصال المباشر</h4>
+                  <p class="text-gray-300">+966 12 345 6789</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-green-600 py-3 px-3 cursor-pointer rounded-lg">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="mr-4">
+                  <h4 class="text-lg font-semibold">البريد الإلكتروني</h4>
+                  <p class="text-gray-300">info@company.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="flex-shrink-0 bg-orange-600 py-3 px-3 cursor-pointer rounded-lg">
+                  <i class="fa-solid fa-comments"></i>
+                </div>
+                <div class="mr-4">
+                  <h4 class="text-lg font-semibold">الدردشة المباشرة</h4>
+                  <p class="text-gray-300">متاحة 24/7</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="w-full lg:w-1/2 bg-white p-8 lg:p-12 rounded-tl-xl rounded-bl-xl shadow-2xl">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">جدولة موعد</h3>
+
+            <form class="space-y-5" id="bookingForm">
+              <div>
+                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">الاسم الكامل *</label>
+                <input type="text" id="name"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg transition duration-300"
+                  placeholder="أدخل اسمك" required>
+              </div>
+            
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">البريد الإلكتروني *</label>
+                <input type="email" id="email"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg transition duration-300"
+                  placeholder="أدخل بريدك الإلكتروني" required>
+              </div>
+            
+              <div>
+                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">رقم الهاتف</label>
+                <input type="tel" id="phone"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg transition duration-300"
+                  placeholder="أدخل رقم هاتفك">
+              </div>
+            
+              <div>
+                <label for="service" class="block text-sm font-medium text-gray-700 mb-1">نوع الخدمة *</label>
+                <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg transition duration-300"
+                  required>
+                  <option value="" disabled selected>اختر الخدمة المطلوبة</option>
+                  <option value="consulting">استشارات أعمال</option>
+                  <option value="development">تطوير البرمجيات</option>
+                  <option value="marketing">التسويق الرقمي</option>
+                  <option value="training">التدريب والتأهيل</option>
+                </select>
+              </div>
+            
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">الرسالة</label>
+                <textarea id="message" rows="4"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition duration-300"
+                  placeholder="أخبرنا المزيد عن احتياجاتك"></textarea>
+              </div>
+            
+              <button type="submit"
+                class="w-full bg-orange-600 hover:bg-orange-700 text-white font-medium py-3 px-6 transition duration-300 flex items-center justify-center gap-2">
+                تأكيد الحجز
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End  Appointment Area -->
+
+
+
+  <!-- Start Partner Area -->
+  <section>
+      <div class="bg-[#fff7f4] py-16 mt-[-60px]">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-wrap items-center justify-evenly gap-2">
+  
+          <!-- Partner Item 1 -->
+          <div class=" p-4"> <!-- single-partner wrapper -->
+            <a href="#">
+              <img src="/img/partner-img5.png" alt="partner logo"
+                class="h-16 object-contain opacity-50 hover:opacity-100 transition-opacity duration-300">
+            </a>
+          </div>
+  
+          <!-- Partner Item 2 -->
+          <div class="partner-item p-4">
+            <a href="#">
+              <img src="/img/partner-img4.png" alt="partner logo"
+                class="h-[95px] object-contain opacity-50 hover:opacity-100 transition-opacity duration-300">
+            </a>
+          </div>
+  
+          <!-- Partner Item 3 -->
+          <div class="partner-item p-4">
+            <a href="#">
+              <img src="/img/partner-img3.png" alt="partner logo"
+                class="h-16 object-contain opacity-50 hover:opacity-100 transition-opacity duration-300">
+            </a>
+          </div>
+  
+          <!-- Partner Item 4 -->
+          <div class="partner-item p-4">
+            <a href="#">
+              <img src="/img/partner-img2.png" alt="partner logo"
+                class="h-[95px] object-contain opacity-50 hover:opacity-100 transition-opacity duration-300">
+            </a>
+          </div>
+  
+          <!-- Partner Item 5 -->
+          <div class="partner-item p-4">
+            <a href="#">
+              <img src="/img/partner-img1.png" alt="partner logo"
+                class="h-[95px] object-contain opacity-50 hover:opacity-100 transition-opacity duration-300">
+            </a>
+          </div>
+  
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End  Partner Area -->
+
+
+
+  <!-- Start Performance Area -->
+  <section class="py-16 relative overflow-hidden">
+    <!-- Background shapes -->
+    <div class="absolute bottom-8\9 left-0 -z-10 max-[1280px]:hidden">
+      <img src="/img/bg-shape3.png" alt="background shape" class="w-[700px]">
+    </div>
+
+
+    <div class="container mx-auto px-8">
+      <div class="flex flex-col lg:flex-row items-center gap-8">
+        <!-- Content Section -->
+        <div class="w-full lg:w-1/2">
+          <div class="mb-12">
+            <span class="inline-block bg-blue-100 text-[#0018ff] text-sm font-semibold px-3 py-1 mb-4 rounded">
+              سير العمل
+            </span>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+              نحن نضمن التشخيص الآمن والعلاجات الفعالة
+            </h2>
+
+            <!-- Progress Items -->
+            <div class="space-y-8" id="progressContainer">
+              <!-- Progress Item 1 -->
+              <div class="flex items-start gap-6 progress-item opacity-0 translate-y-10">
+                <!-- Circular Progress -->
+                <div class="relative w-20 h-20 min-w-[5rem]">
+                  <svg class="w-full h-full progress-circle" viewBox="0 0 36 36">
+                    <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none"
+                      stroke="#e5e7eb" stroke-width="3" />
+                    <path class="progress-path" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+                      fill="none" stroke="#ff5d24" stroke-width="3" stroke-dasharray="0, 100" />
+                    <text x="18" y="20.5" text-anchor="middle" fill="#333" class="text-[10px] font-bold progress-text">0%</text>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800 mb-2">الخدمات المالية</h3>
+                  <p class="text-gray-600">
+                    أبجد هوز الجزر، وتعزيز التطوير الجامعي، لكنها تفعل النوع. أبجد هوز الجزر، وتعزيز التطوير الجامعي،
+                    لكنها تفعل النوع.
+                  </p>
+                </div>
+              </div>
+            
+              <!-- Progress Item 2 -->
+              <div class="flex items-start gap-6 progress-item opacity-0 translate-y-10">
+                <div class="relative w-20 h-20 min-w-[5rem]">
+                  <svg class="w-full h-full progress-circle" viewBox="0 0 36 36">
+                    <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none"
+                      stroke="#e5e7eb" stroke-width="3" />
+                    <path class="progress-path" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+                      fill="none" stroke="#ff5d24" stroke-width="3" stroke-dasharray="0, 100" />
+                    <text x="18" y="20.5" text-anchor="middle" fill="#333" class="text-[10px] font-bold progress-text">0%</text>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800 mb-2">خدمات الأعمال</h3>
+                  <p class="text-gray-600">
+                    أبجد هوز الجزر، وتعزيز التطوير الجامعي، لكنها تفعل النوع. أبجد هوز الجزر، وتعزيز التطوير الجامعي،
+                    لكنها تفعل النوع.
+                  </p>
+                </div>
+              </div>
+            
+              <!-- Progress Item 3 -->
+              <div class="flex items-start gap-6 progress-item opacity-0 translate-y-10">
+                <div class="relative w-20 h-20 min-w-[5rem]">
+                  <svg class="w-full h-full progress-circle" viewBox="0 0 36 36">
+                    <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none"
+                      stroke="#e5e7eb" stroke-width="3" />
+                    <path class="progress-path" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+                      fill="none" stroke="#ff5d24" stroke-width="3" stroke-dasharray="0, 100" />
+                    <text x="18" y="20.5" text-anchor="middle" fill="#333" class="text-[10px] font-bold progress-text">0%</text>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800 mb-2">الاستراتيجية الرقمية</h3>
+                  <p class="text-gray-600">
+                    أبجد هوز الجزر، وتعزيز التطوير الجامعي، لكنها تفعل النوع. أبجد هوز الجزر، وتعزيز التطوير الجامعي،
+                    لكنها تفعل النوع.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image Section -->
+        <div class="w-full lg:w-1/2">
+          <div class="performance-image">
+            <img src="/img/performance-img1.png" alt="performance image"
+              class="w-full max-w-[600px] h-auto object-cover rounded-xl">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Performance Area -->
+
+
+
+  <!-- Start Funfacts Area -->
+  <section class="py-16 relative overflow-hidden primary w-full lg:w-[92%]">
+    <!-- Background Map - Absolute positioned full-width image -->
+    <div class="absolute inset-0">
+      <img src="/img/map1.png" alt="Background map illustration" class="object-cover w-full h-full">
+    </div>
+
+    <div class="container mx-auto px-4 relative z-10">
+      <div class="ml-20 md:ml-0 grid grid-cols-2 md:grid-cols-4 gap-6">
+
+        <!-- Statistic 1: Comfort Stars -->
+        <div class="text-center p-6">
+          <!-- Counter element with data attribute for animation -->
+          <h3 class="text-4xl font-bold text-white mb-2">
+            <span class="counter" data-target="1050">0</span>
+          </h3>
+          <p class="text-white">نجوم الراحة</p>
+        </div>
+
+        <!-- Statistic 2: Professional Staff -->
+        <div class="text-center p-6">
+          <h3 class="text-4xl font-bold text-white mb-2">
+            <span class="counter" data-target="302">0</span>
+          </h3>
+          <p class="text-white">الطاقم المحترف</p>
+        </div>
+
+        <!-- Statistic 3: Years of Experience -->
+        <div class="text-center p-6">
+          <h3 class="text-4xl font-bold text-white mb-2">
+            <span class="counter" data-target="10">0</span>
+          </h3>
+          <p class="text-white">سنوات من الخبرة</p>
+        </div>
+
+        <!-- Statistic 4: Suppliers -->
+        <div class="text-center p-6">
+          <h3 class="text-4xl font-bold text-white mb-2">
+            <span class="counter" data-target="640">0</span>
+          </h3>
+          <p class="text-white">الموردين</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- End Funfacts Area -->
+
+
+
+
+  <!-- Start Pricing Area -->
+  <section class="py-20 bg-[#fff7f4] relative overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8 max-w-7xl relative z-10">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge/Label -->
+        <span class="inline-block bg-orange-100 text-[#ff5d24] text-sm font-semibold px-3 py-1 mb-4 rounded">
+          تثيبت الأسعار
+        </span>
+        <!-- Main Heading -->
+        <h2 class="max-w-[640px] pb-1 md:text-4xl font-bold text-gray-800 mb-4 mx-auto">
+          حزمة الصحة بأسعار معقولة خطة التسعير الخاصة بك ولكن من السهل
+        </h2>
+        <!-- Description Paragraph -->
+        <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+          نقدم مجموعة من الحزم الصحية المصممة بعناية لتلبية متطلبات الأفراد والشركات بجودة عالية وأسعار معقولة.
+        </p>
+      </div>
+
+      <!-- Pricing Cards Grid - Responsive layout -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+
+        <!-- Card 1: Basic Blood Profile -->
+        <div
+          class="text-center mx-auto mt-8 py-[40px] px-[65px] bg-white shadow-sm transition-all duration-300 group hover:shadow-md">
+          <!-- Icon Container with hover effect -->
+          <div
+            class="w-[100px] h-[100px] flex items-center justify-center mx-auto bg-green-200 group-hover:bg-green-400 rounded-full mb-5 transition-colors duration-300">
+            <img src="/img/hypertension.png" alt="Blood pressure monitoring icon"
+              class="w-10 h-10 mx-auto transition duration-300 filter-green group-hover:filter-white">
+          </div>
+
+          <!-- Package Title -->
+          <h3 class="text-2xl font-bold mb-6">الملامح الأساسية للدم</h3>
+
+          <!-- Features List -->
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center">
+              <i class="fa-solid fa-check text-green-400 text-xl"></i>
+              <span class="mr-2">الصوم مطلوب</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-green-400 text-xl"></i>
+              <span class="mr-2">تقرير متاح</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-green-400 text-xl"></i>
+              <span class="mr-2">تلقي تقرير عن طريق البريد الإلكتروني</span>
+            </li>
+          </ul>
+
+          <!-- Price Display -->
+          <div class="mb-6 flex items-baseline justify-center">
+            <span class="text-3xl font-bold">79$</span>
+            <span class="text-lg mr-1">/شهريا</span>
+          </div>
+
+          <!-- CTA Button with hover effect -->
+          <a href="#"
+            class="inline-block bg-green-200 text-[#43c784] group-hover:bg-green-400 group-hover:text-white font-medium py-3 px-6 rounded-lg transition-colors duration-300 w-full text-center">
+            اشتري الآن
+          </a>
+        </div>
+
+        <!-- Card 2: Gold Health Check -->
+        <div
+          class="text-center mx-auto mt-8 py-[40px] px-[65px] bg-white shadow-sm transition-all duration-300 group hover:shadow-md">
+          <!-- Icon Container with hover effect -->
+          <div
+            class="w-[100px] h-[100px] flex items-center justify-center mx-auto bg-red-200 group-hover:bg-red-400 rounded-full mb-5 transition-colors duration-300">
+            <img src="/img/health-screening.png" alt="Comprehensive health screening icon"
+              class="w-10 h-10 mx-auto transition duration-300 filter-red group-hover:filter-white">
+          </div>
+
+          <!-- Package Title -->
+          <h3 class="text-2xl font-bold mb-6"> التحقق من صحة الذهب</h3>
+
+          <!-- Features List -->
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center">
+              <i class="fa-solid fa-check text-red-400 text-xl"></i>
+              <span class="mr-2">الصوم مطلوب</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-red-400 text-xl"></i>
+              <span class="mr-2">تقرير متاح</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-red-400 text-xl"></i>
+              <span class="mr-2">تلقي تقرير عن طريق البريد الإلكتروني</span>
+            </li>
+          </ul>
+
+          <!-- Price Display -->
+          <div class="price mb-6 flex items-baseline justify-center">
+            <span class="text-3xl font-bold">65$</span>
+            <span class="text-lg mr-1">/شهريا</span>
+          </div>
+
+          <!-- CTA Button with hover effect -->
+          <a href="#"
+            class="inline-block bg-red-200 text-[#ff5d24] group-hover:bg-red-400 group-hover:text-white font-medium py-3 px-6 rounded-lg transition-colors duration-300 w-full text-center">
+            اشتري الآن
+          </a>
+        </div>
+
+        <!-- Card 3: Platinum Health Check -->
+        <div
+          class="text-center mx-auto mt-8 py-[40px] px-[65px] bg-white shadow-sm transition-all duration-300 group hover:shadow-md">
+          <!-- Icon Container with hover effect -->
+          <div
+            class="w-[100px] h-[100px] flex items-center justify-center mx-auto bg-orange-100 group-hover:bg-orange-400 rounded-full mb-5 transition-colors duration-300">
+            <img src="/img/glucose-meter.png" alt="Glucose monitoring icon"
+              class="w-10 h-10 mx-auto transition duration-300 filter-orange group-hover:filter-white">
+          </div>
+
+          <!-- Package Title -->
+          <h3 class="text-2xl font-bold mb-6">البلاتين الصحة تحقق</h3>
+
+          <!-- Features List -->
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center">
+              <i class="fa-solid fa-check text-orange-400 text-xl"></i>
+              <span class="mr-2">الصوم مطلوب</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-orange-400 text-xl"></i>
+              <span class="mr-2">تقرير متاح</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa-solid fa-check text-orange-400 text-xl"></i>
+              <span class="mr-2">تلقي تقرير عن طريق البريد الإلكتروني</span>
+            </li>
+          </ul>
+
+          <!-- Price Display -->
+          <div class="price mb-6 flex items-baseline justify-center">
+            <span class="text-3xl font-bold">99$</span>
+            <span class="text-lg mr-1">/شهريا</span>
+          </div>
+
+          <!-- CTA Button with hover effect -->
+          <a href="#"
+            class="inline-block bg-orange-100 text-[#f59f00] group-hover:bg-orange-400 group-hover:text-white font-medium py-3 px-6 rounded-lg transition-colors duration-300 w-full text-center">
+            اشتري الآن
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Pricing Area -->
+
+
+
+  <!-- Start Team Area -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <p class="inline-block text-[#22b663] font-semibold mb-2">
+          <span class="bg-green-100">التق بفريق</span>نا
+        </p>
+        <!-- Main Section Title -->
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          قابل فريقنا من المحترفين المتميزين
+        </h2>
+        <!-- Section Description -->
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+          نقدم لكم نخبة من الخبراء والمتخصصين في مجالاتهم، ملتزمين بتقديم أفضل الخدمات والحلول المبتكرة.
+        </p>
+      </div>
+
+      <!-- Team Members Grid - Responsive layout -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Team Member 1 -->
+        <div class="group text-center">
+          <div class="relative overflow-hidden rounded-full w-56 h-56 mx-auto mb-6">
+            <!-- Team Member Photo -->
+            <img src="/img/team-img1.jpg" alt="Nutrition specialist Agaton Ronald"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <!-- Hover Overlay Effect -->
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+            </div>
+          </div>
+          <!-- Team Member Name -->
+          <h3 class="text-xl font-bold text-gray-800 mb-1">أغاتون رونالد</h3>
+          <p class="text-orange-500 font-medium">أخصائي التغذية</p>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="group text-center">
+          <div class="relative overflow-hidden rounded-full w-56 h-56 mx-auto mb-6">
+            <img src="/img/team-img2.jpg" alt="Spine specialist Robert Reed"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-1">روبرت ريد</h3>
+          <p class="text-orange-500 font-medium">خبير الرقبة والعمود الفقري</p>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="group text-center">
+          <div class="relative overflow-hidden rounded-full w-56 h-56 mx-auto mb-6">
+            <img src="/img/team-img3.jpg" alt="Internal medicine expert Joe Root"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-1">جو روت</h3>
+          <p class="text-orange-500 font-medium">خبير الطب الباطني</p>
+        </div>
+
+        <!-- Team Member 4 -->
+        <div class="group text-center">
+          <div class="relative overflow-hidden rounded-full w-56 h-56 mx-auto mb-6">
+            <img src="/img/images.jpeg" alt="Dental expert Saray Taylor"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-1">ساراي تايلور</h3>
+          <p class="text-orange-500 font-medium">طبيب أسنان خبير</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Team Area -->
+
+
+  <!-- Start Blog Area -->
+  <section class="py-20 bg-[#fff7f4]">
+    <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Section Subtitle with accent styling -->
+        <p class="inline-block text-[#ff5d24] font-semibold mb-2">
+          <span class="bg-orange-100">تحديث</span> الأخبار
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">أحدث المقالات والتحديثات</h2>
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+          اكتشف أحدث الأبحاث والتطورات في مجالنا من خلال مقالاتنا ومدوناتنا المختصة.
+        </p>
+      </div>
+
+      <!-- Blog Cards Container - Responsive grid layout -->
+      <div class="flex flex-wrap -mx-4">
+
+        <!-- Blog Card 1 -->
+        <div class="w-full md:w-1/2 lg:w-1/3 px-4 mb-8">
+          <div class="overflow-hidden group transition duration-300">
+
+            <!-- Article Image with Date Badge -->
+            <div class="relative">
+              <div class="w-[400px] h-auto overflow-hidden">
+                <img src="/img/blog-img9.jpg" alt="Medical research lab with scientists working" class="w-full h-auto">
+              </div>
+              <!-- Publication Date Badge -->
+              <div class="absolute bottom-0 right-0 bg-[#ff5d24] text-white text-sm px-3 py-1">
+                12 سبتمبر ، 2020
+              </div>
+            </div>
+
+            <!-- Article Content -->
+            <div class="p-5">
+              <!-- Author Information -->
+              <span class="text-sm text-gray-500">
+                بواسطة: <a href="#" class="text-gray-600 hover:underline">جون سميث</a>
+              </span>
+
+              <!-- Article Title with Hover Effect -->
+              <h3 class="text-[20px] font-bold text-gray-800 mt-2 hover:text-[#ff5d24] transition duration-300">
+                <a href="#">حقائق سريعة لتحسين قياسات الأجسام المضادة لنصف العمر لهذا العالم في</a>
+              </h3>
+
+              <!-- Article Excerpt -->
+              <p class="text-gray-600 mt-3">
+                هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو شكل توضع
+                الفقرات في الصفحة التي يقرأها. ولذلك يت
+              </p>
+
+              <!-- Read More Link with Icon -->
+              <a href="#"
+                class="mt-3 text-[#ff5d24] inline-flex items-center justify-center hover:text-orange-700 hover:underline">
+                معرفة المزيد
+                <i class="fa-solid fa-arrow-right mr-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Card 2 -->
+        <div class="w-full md:w-1/2 lg:w-1/3 px-4 mb-8">
+          <div class="overflow-hidden group transition duration-300">
+
+            <!-- Article Image with Date Badge -->
+            <div class="relative">
+              <div class="w-[400px] h-auto overflow-hidden">
+                <img src="/img/blog-img8.jpg" alt="Doctor examining medical test results" class="w-full h-auto">
+              </div>
+              <!-- Publication Date Badge -->
+              <div class="absolute bottom-0 right-0 bg-[#ff5d24] text-white text-sm px-3 py-1">
+                25 سبتمبر ، 2020
+              </div>
+            </div>
+
+            <!-- Article Content -->
+            <div class="p-5">
+              <!-- Author Information -->
+              <span class="text-sm text-gray-500">
+                بواسطة: <a href="#" class="text-gray-600 hover:underline">جو روت</a>
+              </span>
+
+              <!-- Article Title with Hover Effect -->
+              <h3 class="text-[20px] font-bold text-gray-800 mt-2 hover:text-[#ff5d24] transition duration-300">
+                <a href="#">حقائق سريعة لتحسين قياسات الأجسام المضادة لنصف العمر لهذا العالم في</a>
+              </h3>
+
+              <!-- Article Excerpt -->
+              <p class="text-gray-600 mt-3">
+                هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو شكل توضع
+                الفقرات في الصفحة التي يقرأها. ولذلك يت
+              </p>
+
+              <!-- Read More Link with Icon -->
+              <a href="#"
+                class="mt-3 text-[#ff5d24] inline-flex items-center justify-center hover:text-orange-700 hover:underline">
+                معرفة المزيد
+                <i class="fa-solid fa-arrow-right mr-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Card 3 -->
+        <div class="w-full md:w-1/2 lg:w-1/3 px-4 mb-8">
+          <div class="overflow-hidden group transition duration-300">
+
+            <!-- Article Image with Date Badge -->
+            <div class="relative">
+              <div class="w-[400px] h-auto overflow-hidden">
+                <img src="/img/blog-img7.jpg" alt="Medical team discussing patient treatment" class="w-full h-auto">
+              </div>
+              <!-- Publication Date Badge -->
+              <div class="absolute bottom-0 right-0 bg-[#ff5d24] text-white text-sm px-3 py-1">
+                9 سبتمبر ، 2020
+              </div>
+            </div>
+
+            <!-- Article Content -->
+            <div class="p-5">
+              <!-- Author Information -->
+              <span class="text-sm text-gray-500">
+                بواسطة: <a href="#" class="text-gray-600 hover:underline">صرحي</a>
+              </span>
+
+              <!-- Article Title with Hover Effect -->
+              <h3 class="text-[20px] font-bold text-gray-800 mt-2 hover:text-[#ff5d24] transition duration-300">
+                <a href="#">حقائق سريعة لتحسين قياسات الأجسام المضادة لنصف العمر لهذا العالم في</a>
+              </h3>
+
+              <!-- Article Excerpt -->
+              <p class="text-gray-600 mt-3">
+                هناك حقيقة مثبتة منذ زمن طويل وهي أن المحتوى المقروء لصفحة ما سيلهي القارئ ع الخارجي للنص أو شكل توضع
+                الفقرات في الصفحة التي يقرأها. ولذلك يت
+              </p>
+
+              <!-- Read More Link with Icon -->
+              <a href="#"
+                class="mt-3 text-[#ff5d24] inline-flex items-center justify-center hover:text-orange-700 hover:underline">
+                معرفة المزيد
+                <i class="fa-solid fa-arrow-right mr-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Blog Area -->
+
+
+
+
+  <!-- Start CAT Area -->
+  <section>
+    <!-- Background Container with full-width image -->
+    <div class="relative w-full h-[500px] bg-cover bg-center" style="background-image: url('/img/cta-bg.png');">
+      <!-- Content Container (centered) -->
+      <div
+        class="relative z-10 text-center max-w-2xl mx-auto flex flex-col justify-center items-center h-full px-4 sm:px-6 lg:px-8 text-white">
+        <!-- Section Heading -->
+        <h3 class="text-2xl sm:text-3xl font-bold mb-4">
+          سنضمن لك دائمًا الحصول على أفضل النتائج
+        </h3>
+
+        <!-- Description Paragraph -->
+        <p class="mb-6 leading-relaxed">
+          تريد أن يكون الألم في وقد انتقد في الواجبات المنزلية آخرون غير مؤلمة ماجنا الفرار لا ينتج متعة الناتجة.
+          السود ليست، ومهدئا للروح، وهذا يعني أنها مهجورة والواجبات العامة من أولئك الذين هم المسؤول عن مشاكلك.
+        </p>
+
+        <!-- Phone Number (clickable link) -->
+        <h2 class="text-4xl font-bold mb-4">
+          <a class="hover:text-green-300 transition-colors duration-200">+(01)1234 387 4444</a>
+        </h2>
+
+        <!-- Call-to-Action Button -->
+        <a href="#"
+          class="inline-block bg-white hover:bg-green-400 text-[#ff5d24] hover:text-white font-medium py-5 px-6 transition-colors duration-300 rounded-lg shadow-md hover:shadow-lg">
+          اتصل بنا
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- End CAT Area -->
+
+  <!-- Start Footer Area -->
+  <footer class="pt-20 pb-10 text-gray-700">
+    <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+      <!-- Footer Columns Grid - Responsive layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <!-- Column 1: Logo and Description -->
+        <div class="space-y-6">
+          <!-- Company Logo -->
+          <a href="#" class="inline-block">
+            <img src="/img/logo.png" alt="Company logo" class="h-10">
+          </a>
+          <!-- Company Description -->
+          <p class="text-gray-600 text-sm leading-relaxed">
+            نقدم حلولاً متكاملة في مجال التحاليل الطبية والبحث العلمي باستخدام أحدث التقنيات وأعلى معايير الجودة لضمان
+            نتائج دقيقة وموثوقة.
+          </p>
+
+          <!-- Newsletter Subscription -->
+          <div class="mt-6">
+            <h4 class="text-lg font-semibold mb-2">النشرة الإخبارية</h4>
+            <form class="flex items-center space-x-2 rtl:space-x-reverse">
+              <input type="email" class="flex-1 p-2 rounded border border-gray-300 text-sm"
+                placeholder="عنوان بريدك الإلكتروني" required>
+              <button type="submit"
+                class="bg-[#ff5d24] text-white p-2 rounded hover:bg-orange-600 transition-colors duration-300">
+                <img src="/img/telegram.png" alt="Subscribe to newsletter" class="w-6 h-6 filter-white">
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h3 class="text-lg font-semibold text-gray-800 mb-5">روابط سريعة</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">عن
+                الشركة</a></li>
+            <li><a href="#"
+                class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">خدماتنا</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">فريق
+                العمل</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">الأسئلة
+                الشائعة</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">خطط
+                الأسعار</a></li>
+            <li><a href="#"
+                class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">المدونة</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services -->
+        <div>
+          <h3 class="text-lg font-semibold text-gray-800 mb-5">خدماتنا</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">التحاليل
+                الطبية</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">الفحوصات
+                الجينية</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">التحاليل
+                الكيميائية</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">الطب
+                الشرعي</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">المناعة
+                والدم</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-orange-500 transition-colors duration-300 text-sm">البحوث
+                العلمية</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact Information -->
+        <div>
+          <h3 class="text-lg font-semibold text-gray-800 mb-5">اتصل بنا</h3>
+          <ul class="space-y-4 text-sm">
+            <!-- Address -->
+            <li class="flex items-start">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500 mt-0.5 ml-2" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>شارع الملك فهد، الرياض، المملكة العربية السعودية</span>
+            </li>
+
+            <!-- Phone Number -->
+            <li class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500 ml-2" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <a href="tel:+966112345678" class="hover:text-orange-500 transition-colors duration-300">+966 11 234
+                5678</a>
+            </li>
+
+            <!-- Email Address -->
+            <li class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500 ml-2" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <a href="mailto:info@example.com"
+                class="hover:text-orange-500 transition-colors duration-300">info@example.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright and Social Media -->
+      <div class="border-t border-gray-200 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+        <!-- Copyright Notice -->
+        <p class="text-sm text-gray-500 mb-4 md:mb-0">
+          © 2023 اسم الشركة. جميع الحقوق محفوظة.
+        </p>
+
+        <!-- Social Media Links -->
+        <div class="flex space-x-4 rtl:space-x-reverse mt-4 md:mt-0">
+          <a href="https://www.twitter.com" aria-label="Twitter"
+            class="text-gray-500 hover:text-orange-500 transition-colors duration-300"><i
+              class="fab fa-twitter"></i></a>
+          <a href="https://www.youtube.com" aria-label="YouTube"
+            class="text-gray-500 hover:text-orange-500 transition-colors duration-300"><i
+              class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com" aria-label="Facebook"
+            class="text-gray-500 hover:text-orange-500 transition-colors duration-300"><i
+              class="fab fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com" aria-label="LinkedIn"
+            class="text-gray-500 hover:text-orange-500 transition-colors duration-300"><i
+              class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com" aria-label="Instagram"
+            class="text-gray-500 hover:text-orange-500 transition-colors duration-300"><i
+              class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer Area -->
+  <script src="page.js"></script>
+</body>
+
+</html>
